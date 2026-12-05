@@ -34,6 +34,7 @@ while [ $# -gt 0 ]; do
         --workspace) WORKSPACE="$2"; shift 2;;
         --no-cache) DOCKER_BUILD_ARG="--pull --no-cache"; shift;;
         --docker-run-arg) DOCKER_RUN_ARG="$2"; shift 2;;
+        --docker-build-arg) DOCKER_BUILD_ARG="$2"; shift 2;;
         --plugins) export INPUT_PLUGINS="$2"; shift 2;;
         --init_groovy) export INPUT_INIT_GROOVY="$2"; shift 2;;
         --entrypoint) export INPUT_ENTRYPOINT="$2"; shift 2;;
