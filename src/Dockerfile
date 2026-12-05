@@ -2,23 +2,19 @@ FROM jenkins/jenkins:lts
 
 USER root
 
-# patch sources.list for old debian versions
-# https://stackoverflow.com/questions/76094428/debian-stretch-repositories-404-not-found
-RUN \
-    if [ $(cat /etc/apt/sources.list | grep stretch-updates | wc -l) != 0 ]; then \
-        sed -i 's/deb.debian.org/archive.debian.org/g' /etc/apt/sources.list; \
-        sed -i 's|security.debian.org|archive.debian.org/debian-security|g' /etc/apt/sources.list; \
-        sed -i '/stretch\/updates/d' /etc/apt/sources.list; \
-        sed -i '/stretch-updates/d' /etc/apt/sources.list; \
-    elif [ $(cat /etc/apt/sources.list | grep buster-updates | wc -l) != 0 ]; then \
-        sed -i 's/deb.debian.org/archive.debian.org/g' /etc/apt/sources.list; \
-        sed -i 's/security.debian.org/archive.debian.org/g' /etc/apt/sources.list; \
-    elif [ $(cat /etc/apt/sources.list | grep bullseye-updates | wc -l) != 0 ]; then \
-        sed -i 's/deb.debian.org/archive.debian.org/g' /etc/apt/sources.list; \
-        sed -i 's/security.debian.org/archive.debian.org/g' /etc/apt/sources.list; \
-        sed -i '/bullseye-updates/d' /etc/apt/sources.list; \
-        sed -i '/bullseye-security/d' /etc/apt/sources.list; \
-    fi
+# Move to archive.debian.org for old debian versions (EOL)
+# and disable check of archived repository dates (Acquire::Check-Valid-Until)
+RUN . /etc/os-release \
+ && case "${VERSION_CODENAME}-${VERSION}" in \
+        *-'9 (stretch)'|buster-*|bullseye-*) \
+            sed -i 's|deb.debian.org|archive.debian.org|g' /etc/apt/sources.list && \
+            sed -i 's|security.debian.org|archive.debian.org|g' /etc/apt/sources.list && \
+            sed -i "/${VERSION_CODENAME}-updates/d" /etc/apt/sources.list && \
+            sed -i "/stretch\/updates/d" /etc/apt/sources.list && \
+            sed -i "/${VERSION_CODENAME}-security/d" /etc/apt/sources.list && \
+            echo 'Acquire::Check-Valid-Until "false";' > /etc/apt/apt.conf.d/99archive \
+            ;; \
+    esac
 
 # install prerequisite debian packages
 RUN apt-get update \
@@ -35,12 +31,13 @@ RUN apt-get update \
  && apt-get clean \
  && rm -rf /var/lib/apt/lists/*
 
-# remove expired certificates (required to get plugins on old versions)
-RUN \
-    if [ $(grep X3 /etc/ca-certificates.conf | wc -l) != 0 ]; then \
-        sed -i '/^mozilla\/DST_Root_CA_X3/s/^/!/' /etc/ca-certificates.conf; \
-        update-ca-certificates -f; \
-    fi
+# update certificates with Mozilla CA Bundle (required to get plugins on old versions)
+RUN . /etc/os-release \
+ && case "${VERSION_CODENAME}-${VERSION}" in \
+        *-'9 (stretch)'|buster-*|bullseye-*) \
+            curl -k -sSL https://curl.se/ca/cacert.pem -o /etc/ssl/certs/ca-certificates.crt \
+            ;; \
+    esac
 
 COPY plugins.txt /usr/share/jenkins/ref/plugins.txt
 # use jenkins-plugin-cli when present, otherwise fallback to old install-plugins.sh
