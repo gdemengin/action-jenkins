@@ -4,7 +4,8 @@ Plugins :
 	OWASP Markup Formatter Plugin (antisamy-markup-formatter) v173.v680e3a_b_69ff3
 	Apache HttpComponents Client 4.x API Plugin (apache-httpcomponents-client-4-api) v4.5.14-269.vfa_2321039a_83
 	ASM API Plugin (asm-api) v9.11.1-226.vff833a_e4c58e
-	Bootstrap 5 API Plugin (bootstrap5-api) v5.3.9-1156.va_4c7fef67c56
+	Authentication and Authorization Commons (auth-commons) v4.v3a_81b_3693e3d
+	Bootstrap 5 API Plugin (bootstrap5-api) v5.3.9-1186.v532617620c70
 	bouncycastle API Plugin (bouncycastle-api) v2.30.1.87-312.v7904f076cdfd
 	Branch API Plugin (branch-api) v2.1303.v9f3b_95dc329d
 	Build Timeout (build-timeout) v1.41
@@ -13,14 +14,14 @@ Plugins :
 	Folders Plugin (cloudbees-folder) v6.1107.v31f8955765c8
 	commons-lang3 v3.x Jenkins API Plugin (commons-lang3-api) v3.21.0-122.v6a_ea_4fd34049
 	commons-text API Plugin (commons-text-api) v1.15.0-218.va_61573470393
-	Credentials Plugin (credentials) v1523.vf4a_f65e66a_a_c
+	Credentials Plugin (credentials) v1527.v7e6fddefd489
 	Credentials Binding Plugin (credentials-binding) v728.v902a_273b_8947
 	Dark Theme (dark-theme) v720.vb_5f22549e48a_
 	Display URL API (display-url-api) v2.226.vff1391f4a_9c4
-	Durable Task Plugin (durable-task) v691.v5cfa_3c3da_a_03
-	ECharts API Plugin (echarts-api) v6.1.0-1321.v86c4c5114494
+	Durable Task Plugin (durable-task) v693.v48cb_3a_dd448a_
+	ECharts API Plugin (echarts-api) v6.1.0-1400.va_e72464c2d40
 	EDDSA API Plugin (eddsa-api) v0.3.0.1-29.v67e9a_1c969b_b_
-	Email Extension Plugin (email-ext) v2094.v5302a_239e72c
+	Email Extension Plugin (email-ext) v2096.vb_ed60b_4f19a_5
 	Font Awesome API Plugin (font-awesome-api) v7.3.1-1013.v0835a_879ec6d
 	Git plugin (git) v5.11.1
 	Git client plugin (git-client) v6.7.3
@@ -30,25 +31,25 @@ Plugins :
 	Gradle Plugin (gradle) v2.22.1283.v53b_41fe4cb_d9
 	Gson API Plugin (gson-api) v2.15.0-212.v085f60a_8093b_
 	Instance Identity (instance-identity) v203.v15e81a_1b_7a_38
-	Ionicons API (ionicons-api) v94.vcc3065403257
+	Ionicons API (ionicons-api) v113.ve4e1b_0b_09616
 	Jackson Annotations 2 API Plugin (jackson-annotations2-api) v2.23-28.v3db_d0f5f2387
 	Jackson 2 API Plugin (jackson2-api) v2.22.4-449.v4ee9f4ec4123
-	Jackson 3 API Plugin (jackson3-api) v3.3.0-106.v7fce5d2b_e547
+	Jackson 3 API Plugin (jackson3-api) v3.3.1-111.v6000059532de
 	Jakarta Activation API (jakarta-activation-api) v2.1.4-1
 	Jakarta Mail API (jakarta-mail-api) v2.1.5-1
 	Jakarta XML Binding API (jakarta-xml-bind-api) v4.0.9-19.v2b_a_5b_44d9a_1c
 	JavaBeans Activation Framework (JAF) API (javax-activation-api) v1.2.0-8
 	JAXB plugin (jaxb) v2.3.9-143.v5979df3304e6
 	Java JSON Web Token (JJWT) Plugin (jjwt-api) v0.13.0-141.vd58b_a_9592b_6c
-	Joda Time API Plugin (joda-time-api) v2.15.1-211.ve499f52b_da_33
+	Joda Time API Plugin (joda-time-api) v2.15.2-217.veb_c26565f52f
 	JQuery3 API Plugin (jquery3-api) v3.8.0-763.vde263c2767db_
-	JSON API Plugin (json-api) v20260814-226.v20f9685d642c
+	JSON API Plugin (json-api) v20261213-235.v45ea_a_9ef118b_
 	JSON Path API Plugin (json-path-api) v3.0.0-236.v4298487c9d01
 	jsoup API Plugin (jsoup) v1.24.1-112.va_e71e68b_60f9
 	JUnit Plugin (junit) v1458.1460.vd53b_087eeb_2c
 	LDAP Plugin (ldap) v825.v2fca_37dd5b_cb_
 	Mailer Plugin (mailer) v534.v1b_36f5864073
-	Matrix Authorization Strategy Plugin (matrix-auth) v3.3
+	Matrix Authorization Strategy Plugin (matrix-auth) v3.3.1
 	Matrix Project Plugin (matrix-project) v954.v656d2cf610c4
 	Mina SSHD API :: Common (mina-sshd-api-common) v2.20.1-199.v8ce76b_c93542
 	Mina SSHD API :: Core (mina-sshd-api-core) v2.20.1-199.v8ce76b_c93542
@@ -59,14 +60,14 @@ Plugins :
 	Pipeline: Groovy Libraries (pipeline-groovy-lib) v822.vc95f70dea_db_7
 	Pipeline: Input Step (pipeline-input-step) v569.v0f8e151653c2
 	Pipeline: Milestone Step (pipeline-milestone-step) v152.v6e22b_8cfc66c
-	Pipeline: Model API (pipeline-model-api) v2.2293.v6e7193cec599
-	Pipeline: Declarative (pipeline-model-definition) v2.2293.v6e7193cec599
-	Pipeline: Declarative Extension Points API (pipeline-model-extensions) v2.2293.v6e7193cec599
+	Pipeline: Model API (pipeline-model-api) v2.2296.vdf475b_647b_d8
+	Pipeline: Declarative (pipeline-model-definition) v2.2296.vdf475b_647b_d8
+	Pipeline: Declarative Extension Points API (pipeline-model-extensions) v2.2296.vdf475b_647b_d8
 	Pipeline: Stage Step (pipeline-stage-step) v345.va_96187909426
-	Pipeline: Stage Tags Metadata (pipeline-stage-tags-metadata) v2.2293.v6e7193cec599
+	Pipeline: Stage Tags Metadata (pipeline-stage-tags-metadata) v2.2296.vdf475b_647b_d8
 	Plain Credentials Plugin (plain-credentials) v199.v9f8e1f741799
-	Plugin Utilities API Plugin (plugin-util-api) v7.1403.vd380b_c42e90c
-	Prism API Plugin (prism-api) v1.30.0-830.v51e96b_cd8df4
+	Plugin Utilities API Plugin (plugin-util-api) v7.1456.v5eea_17588b_b_4
+	Prism API Plugin (prism-api) v1.30.0-881.v4b_4e37b_95122
 	Resource Disposer Plugin (resource-disposer) v0.25
 	SCM API Plugin (scm-api) v732.v830c71a_cfed3
 	Script Security Plugin (script-security) v1436.1438.v3dc5ef7d16f2
@@ -75,20 +76,20 @@ Plugins :
 	SSH Credentials Plugin (ssh-credentials) v372.va_250881b_08cd
 	SSH Build Agents plugin (ssh-slaves) v3.1097.v868116049892
 	Structs Plugin (structs) v362.va_b_695ef4fdf9
-	Theme Manager (theme-manager) v369.v7cc1d6d0b_601
-	Timestamper (timestamper) v1.32
+	Theme Manager (theme-manager) v371.v8495c7d6a_944
+	Timestamper (timestamper) v1042.v7996c05c9c96
 	Token Macro Plugin (token-macro) v477.vd4f0dc3cb_cf1
 	Trilead API Plugin (trilead-api) v2.284.v1974ea_324382
-	Variant Plugin (variant) v70.va_d9f17f859e0
+	Variant Plugin (variant) v88.ve669a_7ecb_e39
 	Woodstox Core API Plugin (woodstox-core-api) v7.3.0-16.v017f30ed004c
 	Pipeline (workflow-aggregator) v608.v67378e9d3db_1
 	Pipeline: API (workflow-api) v1429.v7a_1b_efb_a_f7c5
-	Pipeline: Basic Steps (workflow-basic-steps) v1129.v60e3c7e6654d
-	Pipeline: Groovy (workflow-cps) v4403.4405.va_b_cdb_b_d0b_89f
+	Pipeline: Basic Steps (workflow-basic-steps) v1135.va_71e373564a_3
+	Pipeline: Groovy (workflow-cps) v4410.vb_cd9345ec5d5
 	Pipeline: Nodes and Processes (workflow-durable-task-step) v1479.v56e587f413a_7
 	Pipeline: Job (workflow-job) v1624.ve973eb_34e031
 	Pipeline: Multibranch (workflow-multibranch) v842.v3a_b_59b_57b_e6e
 	Pipeline: SCM Step (workflow-scm-step) v487.v41313a_96b_65d
-	Pipeline: Step API (workflow-step-api) v730.vdc9cb_b_1ea_43a_
+	Pipeline: Step API (workflow-step-api) v741.v5263d8b_93a_2b_
 	Pipeline: Supporting APIs (workflow-support) v1035.v6a_23b_e298a_5d
 	Workspace Cleanup Plugin (ws-cleanup) v0.49
